@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YCP - Young Catholic Professionals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>YCP</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#history" class="nav-link">History</a></li>
+                <li><a href="#executives" class="nav-link">Executives</a></li>
+                <li><a href="#join" class="nav-link">Join Us</a></li>
+                <li><a href="#news" class="nav-link">News</a></li>
+                <li><a href="#adverts" class="nav-link">Adverts</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <div class="hero-content">
+                    <div class="hero-logo">
+                        <img src="https://via.placeholder.com/200x200/6A1B9A/FFFFFF?text=YCP" alt="YCP Logo" class="logo-img">
+                    </div>
+                    <h1 class="hero-title">Welcome to YCP</h1>
+                    <p class="hero-motto">"Building Faith, Building Future"</p>
+                    <p class="hero-subtitle">Young Catholic Professionals - Growing Together in Faith and Service</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="https://via.placeholder.com/800x600/9C27B0/FFFFFF?text=St.+Augustine" alt="St. Augustine" class="saint-img">
+                    </div>
+                    <h2 class="hero-title">Inspired by St. Augustine</h2>
+                    <p class="hero-subtitle">Living our faith through service and community</p>
+                </div>
+            </div>
+            <button class="carousel-btn prev" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="carousel-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About YCP</h2>
+            <div class="about-content">
+                <div class="about-intro">
+                    <p class="intro-text">
+                        The Young Catholic Professionals (YCP) is a vibrant community of young professionals 
+                        dedicated to growing in faith, building meaningful relationships, and serving our 
+                        community. We strive to integrate our Catholic faith into our professional lives 
+                        while supporting one another in our spiritual journey.
+                    </p>
+                </div>
+                <div class="mission-vision">
+                    <div class="mission-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>
+                            To empower young Catholic professionals to live out their faith authentically 
+                            in their workplaces and communities, fostering spiritual growth, professional 
+                            development, and service to others.
+                        </p>
+                    </div>
+                    <div class="vision-card">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>
+                            To be a leading community where young Catholic professionals find support, 
+                            inspiration, and opportunities to grow in faith while making a positive 
+                            impact in society through their professional expertise and service.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section history-section">
+        <div class="container">
+            <h2 class="section-title">Our History</h2>
+            <div class="history-content">
+                <div class="establishment-info">
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Established: [Insert Date]</span>
+                    </div>
+                </div>
+                <div class="founding-members">
+                    <h3>Founding Members / Pioneer Executives</h3>
+                    <div class="members-grid">
+                        <div class="member-card">
+                            <i class="fas fa-user"></i>
+                            <p>[Founding Member Name]</p>
+                            <span>Position</span>
+                        </div>
+                        <div class="member-card">
+                            <i class="fas fa-user"></i>
+                            <p>[Founding Member Name]</p>
+                            <span>Position</span>
+                        </div>
+                        <div class="member-card">
+                            <i class="fas fa-user"></i>
+                            <p>[Founding Member Name]</p>
+                            <span>Position</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <h3>Growth Timeline</h3>
+                    <div class="timeline-container">
+                        <div class="timeline-item">
+                            <div class="timeline-year">[Year]</div>
+                            <div class="timeline-content">
+                                <h4>Establishment</h4>
+                                <p>YCP was founded with a vision to unite young Catholic professionals.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">[Year]</div>
+                            <div class="timeline-content">
+                                <h4>First Major Event</h4>
+                                <p>Organized our first community service project.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">[Year]</div>
+                            <div class="timeline-content">
+                                <h4>Expansion</h4>
+                                <p>Grew to [number] active members across the region.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">[Year]</div>
+                            <div class="timeline-content">
+                                <h4>Current</h4>
+                                <p>Continuing to serve and grow our community.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executives Section -->
+    <section id="executives" class="section executives-section">
+        <div class="container">
+            <h2 class="section-title">Our Executives</h2>
+            <div class="executives-grid" id="executivesGrid">
+                <!-- Executives will be dynamically loaded here -->
+                <div class="executive-card">
+                    <div class="executive-photo">
+                        <img src="https://via.placeholder.com/200x200/9C27B0/FFFFFF?text=Photo" alt="Executive Photo">
+                    </div>
+                    <h3>[Executive Name]</h3>
+                    <p class="executive-position">President</p>
+                    <div class="executive-contact">
+                        <p><i class="fas fa-envelope"></i> email@example.com</p>
+                        <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    </div>
+                </div>
+                <div class="executive-card">
+                    <div class="executive-photo">
+                        <img src="https://via.placeholder.com/200x200/9C27B0/FFFFFF?text=Photo" alt="Executive Photo">
+                    </div>
+                    <h3>[Executive Name]</h3>
+                    <p class="executive-position">Vice President</p>
+                    <div class="executive-contact">
+                        <p><i class="fas fa-envelope"></i> email@example.com</p>
+                        <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    </div>
+                </div>
+                <div class="executive-card">
+                    <div class="executive-photo">
+                        <img src="https://via.placeholder.com/200x200/9C27B0/FFFFFF?text=Photo" alt="Executive Photo">
+                    </div>
+                    <h3>[Executive Name]</h3>
+                    <p class="executive-position">Secretary</p>
+                    <div class="executive-contact">
+                        <p><i class="fas fa-envelope"></i> email@example.com</p>
+                        <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    </div>
+                </div>
+            </div>
+            <p class="update-note">
+                <i class="fas fa-info-circle"></i> Executive information is automatically updated when new executives resume office.
+            </p>
+        </div>
+    </section>
+
+    <!-- Join/Membership Section -->
+    <section id="join" class="section join-section">
+        <div class="container">
+            <h2 class="section-title">Join YCP</h2>
+            <p class="section-subtitle">Become part of our growing community of young Catholic professionals</p>
+            <div class="form-container">
+                <form id="membershipForm" class="membership-form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="profession">Profession/Occupation *</label>
+                        <input type="text" id="profession" name="profession" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Location *</label>
+                        <input type="text" id="location" name="location" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Why do you want to join YCP? (Optional)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Submit Application
+                    </button>
+                </form>
+                <div class="form-info">
+                    <p><i class="fas fa-envelope"></i> Submissions will be sent to: <strong>[Insert YCP Email Here]</strong></p>
+                    <p><i class="fas fa-database"></i> Your data will be stored for documentation and onboarding purposes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Announcements Section -->
+    <section id="news" class="section news-section">
+        <div class="container">
+            <h2 class="section-title">News & Announcements</h2>
+            <div class="news-container">
+                <div class="news-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="activities">Activities</button>
+                    <button class="filter-btn" data-filter="mass">Mass Schedules</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="charity">Charity Projects</button>
+                </div>
+                <div class="news-grid" id="newsGrid">
+                    <article class="news-card" data-category="events">
+                        <div class="news-date">
+                            <span class="day">15</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>Upcoming Retreat</h3>
+                            <p>Join us for our annual spiritual retreat on [Date]. Registration is now open.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card" data-category="mass">
+                        <div class="news-date">
+                            <span class="day">20</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>Christmas Mass Schedule</h3>
+                            <p>Special Christmas Mass will be held on December 24th at 6:00 PM.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card" data-category="charity">
+                        <div class="news-date">
+                            <span class="day">25</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>Charity Drive Success</h3>
+                            <p>Thank you to all members who contributed to our recent charity drive.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="news-card" data-category="activities">
+                        <div class="news-date">
+                            <span class="day">30</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="news-content">
+                            <h3>Monthly Meeting</h3>
+                            <p>Our next monthly meeting will be held on [Date]. All members are welcome.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="admin-note">
+                <p><i class="fas fa-shield-alt"></i> Admin panel available for future updates</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adverts Section -->
+    <section id="adverts" class="section adverts-section">
+        <div class="container">
+            <h2 class="section-title">Member Advertisements</h2>
+            <p class="section-subtitle">Support our members' businesses and network within our community</p>
+            <div class="adverts-grid" id="advertsGrid">
+                <div class="advert-card">
+                    <div class="advert-image">
+                        <img src="https://via.placeholder.com/400x300/E91E63/FFFFFF?text=Business+Ad" alt="Business Advertisement">
+                    </div>
+                    <div class="advert-content">
+                        <h3>[Business Name]</h3>
+                        <p class="advert-description">[Business Description]</p>
+                        <div class="advert-contact">
+                            <p><i class="fas fa-phone"></i> Contact: [Phone]</p>
+                            <p><i class="fas fa-envelope"></i> Email: [Email]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="advert-card">
+                    <div class="advert-image">
+                        <img src="https://via.placeholder.com/400x300/E91E63/FFFFFF?text=Business+Ad" alt="Business Advertisement">
+                    </div>
+                    <div class="advert-content">
+                        <h3>[Business Name]</h3>
+                        <p class="advert-description">[Business Description]</p>
+                        <div class="advert-contact">
+                            <p><i class="fas fa-phone"></i> Contact: [Phone]</p>
+                            <p><i class="fas fa-envelope"></i> Email: [Email]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="advert-card">
+                    <div class="advert-image">
+                        <img src="https://via.placeholder.com/400x300/E91E63/FFFFFF?text=Business+Ad" alt="Business Advertisement">
+                    </div>
+                    <div class="advert-content">
+                        <h3>[Business Name]</h3>
+                        <p class="advert-description">[Business Description]</p>
+                        <div class="advert-contact">
+                            <p><i class="fas fa-phone"></i> Contact: [Phone]</p>
+                            <p><i class="fas fa-envelope"></i> Email: [Email]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="advert-submit">
+                <p>Want to display your business ad? <a href="#join">Contact us</a> to get started.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">Memories from our events, charity programs, retreats, and meetings</p>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="charity">Charity Programs</button>
+                <button class="filter-btn" data-filter="retreats">Retreats</button>
+                <button class="filter-btn" data-filter="meetings">Meetings</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="events">
+                    <img src="https://via.placeholder.com/400x300/6A1B9A/FFFFFF?text=Event+Photo" alt="Event Photo">
+                    <div class="gallery-overlay">
+                        <h4>Event Name</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="charity">
+                    <img src="https://via.placeholder.com/400x300/9C27B0/FFFFFF?text=Charity+Photo" alt="Charity Photo">
+                    <div class="gallery-overlay">
+                        <h4>Charity Program</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="retreats">
+                    <img src="https://via.placeholder.com/400x300/E91E63/FFFFFF?text=Retreat+Photo" alt="Retreat Photo">
+                    <div class="gallery-overlay">
+                        <h4>Spiritual Retreat</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="meetings">
+                    <img src="https://via.placeholder.com/400x300/6A1B9A/FFFFFF?text=Meeting+Photo" alt="Meeting Photo">
+                    <div class="gallery-overlay">
+                        <h4>Monthly Meeting</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="https://via.placeholder.com/400x300/9C27B0/FFFFFF?text=Event+Photo" alt="Event Photo">
+                    <div class="gallery-overlay">
+                        <h4>Event Name</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="charity">
+                    <img src="https://via.placeholder.com/400x300/E91E63/FFFFFF?text=Charity+Photo" alt="Charity Photo">
+                    <div class="gallery-overlay">
+                        <h4>Charity Program</h4>
+                        <p>Date: [Date]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YCP</h3>
+                    <p>Young Catholic Professionals</p>
+                    <p>Building Faith, Building Future</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#history">History</a></li>
+                        <li><a href="#executives">Executives</a></li>
+                        <li><a href="#join">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#news">News & Announcements</a></li>
+                        <li><a href="#adverts">Adverts</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> [Insert YCP Email Here]</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Young Catholic Professionals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Gallery -->
+    <div id="galleryModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div class="modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
